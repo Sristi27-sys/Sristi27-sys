@@ -38,6 +38,23 @@ I build web apps that make live data easy to see and act on.<br>
 | 📱 **Android features** | Java on the Android SDK: Bluetooth pairing, CameraX + ML Kit scanning |
 | 🚢 **Shipping it** | Docker and GitHub Actions CI |
 
+## 🚗 Side project: ParkPulse
+
+A real-time smart parking app I designed, built and run myself. **[Try it live](https://sristi27-sys.github.io/parkpulse/)** · [Source](https://github.com/Sristi27-sys/parkpulse) · [API docs](https://parkpulse-api-65o4.onrender.com/api/swagger-ui.html)
+
+<a href="https://sristi27-sys.github.io/parkpulse/">
+  <img src="https://sristi27-sys.github.io/images/parkpulse-map.webp" alt="ParkPulse live floor map" width="860">
+</a>
+
+- **Live floor maps** for 3 garages: sensor events stream over STOMP/WebSocket and spaces change colour the moment a car arrives
+- **No double booking**: optimistic locking plus a PostgreSQL exclusion constraint, proven by a 20-thread test
+- **Book ahead, pay, check in**: per-garage rates, simulated checkout with GST receipts and a QR pass scanned by phone camera
+- **Alerts** pushed to each user's own queue, with optional browser notifications
+- **Spring Security + JWT** with an admin role, rate-limited writes, a 12-hour occupancy forecast and EV charging sessions
+- **Installable PWA** that falls back to an in-browser demo when the free API sleeps; 280+ unit, Testcontainers and Playwright tests gate every deploy
+
+React 19 · TypeScript · Redux Toolkit · Material UI · Konva.js · Leaflet · Java 21 · Spring Boot · PostgreSQL · Docker · GitHub Actions
+
 ## ⭐ Highlights
 
 - **SmartLens Automated Sensing Validation Tool** (Zebra): built end to end, a React 19 + Konva.js floor-map UI and a Web API with 35+ REST endpoints, streaming Kafka (Avro/Protobuf) tag events to the browser over WebSockets
