@@ -5,7 +5,7 @@
 ### Full Stack Software Engineer · React.js, TypeScript & Java
 
 I build web apps that make live data easy to see and act on.<br>
-6+ years shipping React front ends, REST services and Android features for **IoT**, **RFID** and **fintech** products.
+6+ years shipping React front ends, REST services and Java (Spring Boot) applications for **IoT**, **RFID** and **fintech** products.
 
 [![Website](https://img.shields.io/badge/Website-sristi27--sys.github.io-9b1c6e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sristi27-sys.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sristi-rajput)
@@ -33,7 +33,7 @@ I build web apps that make live data easy to see and act on.<br>
 |---|---|
 | ⚡ **Real-time dashboards** | Kafka → WebSocket pipelines that push live IoT events to the browser |
 | ⚛️ **React & TypeScript front ends** | Redux Toolkit, Material UI, Ant Design and Konva.js canvases |
-| 🔌 **REST APIs & data** | Controller–service–repository APIs, PostgreSQL, OpenAPI/Swagger |
+| 🔌 **Back end & data** | Java (Spring Boot) services, REST APIs, PostgreSQL, OpenAPI/Swagger |
 | 🧩 **Micro-frontends & sign-in** | Vite + Module Federation with Keycloak (OIDC) and JWT |
 | 📱 **Android features** | Java on the Android SDK: Bluetooth pairing, CameraX + ML Kit scanning |
 | 🚢 **Shipping it** | Docker and GitHub Actions CI |
@@ -57,7 +57,7 @@ I build web apps that make live data easy to see and act on.<br>
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
