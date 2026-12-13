@@ -43,7 +43,7 @@ I build web apps that make live data easy to see and act on.<br>
 A real-time smart parking app I designed, built and run myself. **[Try it live](https://sristi27-sys.github.io/parkpulse/)** · [Source](https://github.com/Sristi27-sys/parkpulse) · [API docs](https://parkpulse-api-65o4.onrender.com/api/swagger-ui.html)
 
 <a href="https://sristi27-sys.github.io/parkpulse/">
-  <img src="https://sristi27-sys.github.io/images/parkpulse-map.webp" alt="ParkPulse live floor map" width="860">
+  <img src="https://raw.githubusercontent.com/Sristi27-sys/parkpulse/main/docs/screenshots/demo.gif" alt="ParkPulse demo: the live floor map updating, reserving and paying for a space, the QR pass, the garage map, EV chargers, the 12-hour forecast, an admin's takings by month and dark mode" width="860">
 </a>
 
 - **Live floor maps** for 3 garages: sensor events stream over STOMP/WebSocket and spaces change colour the moment a car arrives
