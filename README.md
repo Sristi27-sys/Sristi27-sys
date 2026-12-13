@@ -51,7 +51,7 @@ A real-time smart parking app I designed, built and run myself. **[Try it live](
 - **Book ahead, pay, check in**: per-garage rates, simulated checkout with GST receipts and a QR pass scanned by phone camera
 - **Alerts** pushed to each user's own queue, with optional browser notifications
 - **Spring Security + JWT** with an admin role, rate-limited writes, a 12-hour occupancy forecast and EV charging sessions
-- **Installable PWA** that falls back to an in-browser demo when the free API sleeps; 389 unit, Testcontainers and Playwright tests run in CI on every code change, and the website deploys only after its tests pass
+- **Installable PWA** that falls back to an in-browser demo when the free API sleeps; 390 unit, Testcontainers and Playwright tests run in CI on every code change, and the website deploys only after its tests pass
 
 React 19 · TypeScript · Redux Toolkit · Material UI · Konva.js · Leaflet · Java 21 · Spring Boot · PostgreSQL · Docker · GitHub Actions
 
