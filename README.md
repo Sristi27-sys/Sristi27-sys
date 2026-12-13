@@ -55,6 +55,13 @@ A real-time smart parking app I designed, built and run myself. **[Try it live](
 
 React 19 · TypeScript · Redux Toolkit · Material UI · Konva.js · Leaflet · Java 21 · Spring Boot · PostgreSQL · Docker · GitHub Actions
 
+**What I'd do next**
+
+- Ingest real sensor data over MQTT, with Kafka as the backbone
+- Real charger telemetry (OCPP) instead of simulated EV sessions
+- A real payment gateway (in test mode) behind the checkout
+- Sign-in with an identity provider (OIDC) next to email and password
+
 ## ⭐ Highlights
 
 - **SmartLens Automated Sensing Validation Tool** (Zebra): built end to end, a React 19 + Konva.js floor-map UI and a Web API with 35+ REST endpoints, streaming Kafka (Avro/Protobuf) tag events to the browser over WebSockets
